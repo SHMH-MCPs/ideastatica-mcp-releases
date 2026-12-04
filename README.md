@@ -31,3 +31,13 @@ The live tools need a licensed IDEA StatiCa (the Basic licence type has no API).
 
 IDEA StatiCa MCP is a product of the SHMH-MCPs family (Revit, Navisworks, 3ds Max, ETABS, SAFE, STAAD MCP). IDEA StatiCa is a trademark
 of IDEA StatiCa s.r.o.; IDEA StatiCa MCP is not affiliated with or endorsed by IDEA StatiCa.
+
+## Install with an AI agent
+
+Claude Code, Codex, Cursor, Gemini CLI, Cline or any AI assistant that can run commands on your Windows PC can install
+IDEA StatiCa MCP for you, unattended and without administrator rights. Paste this into it:
+
+> Install IDEA StatiCa MCP on this Windows PC for me, following https://aecomcps.com/install/ideastatica.md. Then tell me what to restart.
+
+The steps it follows are in [llms-install.md](llms-install.md) (also at https://aecomcps.com/install/ideastatica.md). You then
+sign in once in the window that opens and restart your AI assistant.
